@@ -1,18 +1,3 @@
-Ta strona to podsumowanie zakresu możliwości każdego rodzaju użytkownika.
-
-# Użytkownik
-
-Użytkownik to niezarejestrowana osoba.
-
-## Dostępne funkcjonalności
-
-* Zalogowanie do serwisu
-* Rejestracja w serwisie
-
-## Jak zostać Klientem?
-
-Nie dotyczy.
-
 # Klient
 
 Klient to każdy Użytkownik w serwisie. 
