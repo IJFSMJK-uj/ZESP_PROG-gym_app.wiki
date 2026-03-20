@@ -1,1 +1,1 @@
-Welcome to the ZESP_PROG-gym_app wiki!
+Projekt aplikacji internetowej realizowany w ramach warsztatów z programowania zespołowego na Uniwersytecie Jagiellońskim (2026), którego celem jest stworzenie zintegrowanego systemu do zarządzania treningami personalnymi oraz komunikacją pomiędzy klientami, trenerami i siłowniami.
