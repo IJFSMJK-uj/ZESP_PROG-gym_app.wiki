@@ -1,15 +1,11 @@
 Ta strona to podsumowanie zakresu możliwości każdego rodzaju użytkownika.
 
-***
-
 # Użytkownik
 
 Użytkownik to niezarejestrowana osoba, która ma dostęp do funkcjonalności:
 
 * Zalogowanie do serwisu
 * Rejestracja w serwisie
-
-***
 
 # Klient
 
@@ -24,15 +20,11 @@ Klient to każdy Użytkownik w serwisie. Dziedziczy funkcjonalności Użytkownik
 * Wybór "ulubionej" siłowni
 * Wgląd w mapę siłowni
 
-***
-
 # Trener
 
 Trener to każdy Klient, który ma status Trenera. Dziedziczy funkcjonalności Klienta, oraz dodatkowo:
 
 * ![TODO](https://wiki.iis.uj.edu.pl/lib/images/smileys/fixme.svg)
-
-***
 
 # Siłownia
 
