@@ -1,4 +1,4 @@
-Klient to każdy zalogowany Użytkownik w serwisie. 
+Klient to zalogowany Użytkownik, który ma rolę Klienta. Każdy nowo zarejestrowany Użytkownik ma automatycznie przypisaną rolę Klienta.
 
 ## Dostępne funkcjonalności
 
