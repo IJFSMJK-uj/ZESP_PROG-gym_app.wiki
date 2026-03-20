@@ -1,9 +1,4 @@
-Po rejestracji w serwisie, każdy użytkownik ma przypisane:
-
-* email (ustalony na etapie rejestracji)
-* hash hasło (ustalone na etapie rejestracji)
-* nazwę użytkownika
-* rolę (domyślnie przypisana jest rola Klient)
+Ta strona to podsumowanie zakresu możliwości każdego rodzaju użytkownika.
 
 ***
 
