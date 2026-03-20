@@ -13,6 +13,6 @@ Dziedziczy funkcjonalności Użytkownika, oraz dodatkowo:
 * Wybór "ulubionej" siłowni
 * Wgląd w mapę siłowni
 
-## Jak zostać Klientem?
+## Jak zostać Klientem
 
 Rejestracja w systemie za pomocą formularza rejestracji.
