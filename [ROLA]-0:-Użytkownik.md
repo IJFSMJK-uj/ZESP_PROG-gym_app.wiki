@@ -5,6 +5,6 @@ Użytkownik to każda niezarejestrowana osoba.
 * Zalogowanie do serwisu
 * Rejestracja w serwisie
 
-## Jak zostać Użytkownikiem?
+## Jak zostać Użytkownikiem
 
 Nie dotyczy.
