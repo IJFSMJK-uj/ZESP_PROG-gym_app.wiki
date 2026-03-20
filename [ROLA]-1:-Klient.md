@@ -1,4 +1,4 @@
-Klient to każdy Użytkownik w serwisie. 
+Klient to każdy zalogowany Użytkownik w serwisie. 
 
 ## Dostępne funkcjonalności
 
