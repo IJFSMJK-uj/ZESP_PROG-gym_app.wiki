@@ -7,3 +7,5 @@ Informacje do poprawy/usunięcia/zmiany/dodania należy stosownie oznaczać prze
 Nazwy stron są zdefiniowane odpowiednio:
 
 `[KATEGORIA] numer_kolejny: Nazwa strony` - przykładowo: `[ROLA] 0: Użytkownik`.
+
+Stan Wiki powinien być aktualizowany na bieżąco wraz z dodawaniem nowych funkcjonalności, oraz poprawiany przez osoby pracujące nad projektem w celu utrzymania aktualnej, dokładnej i precyzyjnej dokumentacji projektu.
