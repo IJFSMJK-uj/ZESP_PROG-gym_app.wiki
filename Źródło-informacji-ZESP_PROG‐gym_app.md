@@ -1,8 +1,4 @@
-**Aplikacja do treningów** – projekt aplikacji internetowej realizowany w ramach zajęć z programowania zespołowego na Uniwersytecie Jagiellońskim (2026), którego celem jest stworzenie zintegrowanego systemu do zarządzania treningami personalnymi oraz komunikacją pomiędzy klientami, trenerami i siłowniami.
-
-Aplikacja umożliwia użytkownikom wyszukiwanie trenerów personalnych w wybranych siłowniach, rezerwowanie treningów oraz otrzymywanie spersonalizowanych planów treningowych. System wspiera także bieżącą komunikację między klientem a trenerem, co pozwala na dostosowanie programu treningowego do indywidualnych potrzeb i postępów użytkownika.
-
-Trenerzy korzystający z aplikacji mają dostęp do narzędzi umożliwiających monitorowanie postępów swoich klientów, planowanie treningów oraz tworzenie szczegółowych planów treningowych obejmujących ćwiczenia, liczbę powtórzeń, obciążenia oraz dodatkowe notatki. Klienci mogą z kolei przekazywać informacje zwrotne dotyczące wykonanych ćwiczeń i całych sesji treningowych.
+Projekt aplikacji internetowej realizowany w ramach warsztatów z programowania zespołowego na Uniwersytecie Jagiellońskim (2026), którego celem jest stworzenie zintegrowanego systemu do zarządzania treningami personalnymi oraz komunikacją pomiędzy klientami, trenerami i siłowniami.
 
 ***
 
