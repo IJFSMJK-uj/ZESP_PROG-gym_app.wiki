@@ -2,14 +2,24 @@ Ta strona to podsumowanie zakresu możliwości każdego rodzaju użytkownika.
 
 # Użytkownik
 
-Użytkownik to niezarejestrowana osoba, która ma dostęp do funkcjonalności:
+Użytkownik to niezarejestrowana osoba.
+
+## Dostępne funkcjonalności
 
 * Zalogowanie do serwisu
 * Rejestracja w serwisie
 
+## Jak zostać Klientem?
+
+Nie dotyczy.
+
 # Klient
 
-Klient to każdy Użytkownik w serwisie. Dziedziczy funkcjonalności Użytkownika, oraz dodatkowo:
+Klient to każdy Użytkownik w serwisie. 
+
+## Dostępne funkcjonalności
+
+Dziedziczy funkcjonalności Użytkownika, oraz dodatkowo:
 
 * Wylogowanie z serwisu
 * Wgląd w informacje o swoim profilu (Klient nie ma wglądu w profile innych Klientów)
@@ -19,6 +29,10 @@ Klient to każdy Użytkownik w serwisie. Dziedziczy funkcjonalności Użytkownik
 * Zmiana nazwy użytkownika
 * Wybór "ulubionej" siłowni
 * Wgląd w mapę siłowni
+
+## Jak zostać Klientem?
+
+Rejestracja w systemie za pomocą formularza rejestracji.
 
 # Trener
 
