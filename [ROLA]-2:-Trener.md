@@ -1,4 +1,4 @@
-Trener to każdy Klient, który ma status Trenera. 
+Trener to każdy Użytkownik, który ma rolę Trenera. 
 
 ## Dostępne funkcjonalności
 
