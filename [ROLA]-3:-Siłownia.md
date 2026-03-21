@@ -1,7 +1,5 @@
 Siłownia to każdy Użytkownik, który ma rolę Siłowni. 
 
-UWAGA: Siłownia ma osobny panel edycji profilu, jako że jest odrębnym bytem fizycznym.
-
 ## Dostępne funkcjonalności:
 
 Siłownia, jako odrębny byt fizyczny, nie dziedziczy funkcjonalności po Kliencie.
